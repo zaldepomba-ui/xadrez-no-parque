@@ -1,0 +1,18 @@
+/
+  Cache-Control: no-cache
+/index.html
+  Cache-Control: no-cache
+/assets/*
+  Cache-Control: public, max-age=0, must-revalidate
+/bundles/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Jogo montado em uma subpasta do site.
+/:base/
+  Cache-Control: no-cache
+/:base/index.html
+  Cache-Control: no-cache
+/:base/assets/*
+  Cache-Control: public, max-age=0, must-revalidate
+/:base/bundles/*
+  Cache-Control: public, max-age=31536000, immutable

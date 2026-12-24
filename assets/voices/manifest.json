@@ -1,0 +1,2080 @@
+{
+ "version": 1,
+ "model": "eleven_v4_turbo",
+ "voices": {
+  "zeze": {
+   "voiceId": "Qrdut83w0Cr152Yb4Xn3",
+   "voiceName": "Paulo Radames",
+   "lines": {
+    "e2cc3842ab6ff0c3": {
+     "file": "zeze/e2cc3842ab6ff0c3.mp3",
+     "text": "Ô, senta aí que hoje o tabuleiro tá com cara de vitória!"
+    },
+    "90af03773dc73c88": {
+     "file": "zeze/90af03773dc73c88.mp3",
+     "text": "Hmm, deixa eu pensar... ou será que eu já pensei? Ah, deixa pra lá."
+    },
+    "d589bb9c5347623d": {
+     "file": "zeze/d589bb9c5347623d.mp3",
+     "text": "Ô, você tá dormindo aí? Eu já tô contando as formiguinhas."
+    },
+    "e84745762ed894cb": {
+     "file": "zeze/e84745762ed894cb.mp3",
+     "text": "Opa! Acertei essa sem querer, mas conta como mérito, né?"
+    },
+    "3c777485de242048": {
+     "file": "zeze/3c777485de242048.mp3",
+     "text": "Eita! Essa peça tava pendurada igual roupa no varal, hein!"
+    },
+    "4e049e683ffdb4d7": {
+     "file": "zeze/4e049e683ffdb4d7.mp3",
+     "text": "Caramba, essa foi boa! Você tá roubando o meu jeito de jogar!"
+    },
+    "80f98bb4c31ec619": {
+     "file": "zeze/80f98bb4c31ec619.mp3",
+     "text": "Xeque! Tá vendo? Fiquei com medo de mim mesmo agora."
+    },
+    "1dc0ddada02df0d0": {
+     "file": "zeze/1dc0ddada02df0d0.mp3",
+     "text": "Peguei sua peça! Ops, era a minha, ou não? Deixa pra lá."
+    },
+    "9dcc37d418cca505": {
+     "file": "zeze/9dcc37d418cca505.mp3",
+     "text": "Ah, perdi? Ô sorte a minha de não ter pagado nada, né?"
+    },
+    "a0ff2c553562d016": {
+     "file": "zeze/a0ff2c553562d016.mp3",
+     "text": "Ganhei! Vou dançar aqui na cadeira, olha só o meu passinho!"
+    },
+    "87fb7f42585a548d": {
+     "file": "zeze/87fb7f42585a548d.mp3",
+     "text": "Empate? Então ninguém perdeu, e a gente fica amigo. Bonito!"
+    },
+    "9af6259dd9f33620": {
+     "file": "zeze/9af6259dd9f33620.mp3",
+     "text": "Aceito o empate! Já tava com o braço doendo de tanto pensar."
+    },
+    "5b7c28b3caedbb60": {
+     "file": "zeze/5b7c28b3caedbb60.mp3",
+     "text": "Nada disso! Eu ainda vou te ganhar, viu? Tenho truque na manga."
+    },
+    "737b5fd275342e6f": {
+     "file": "zeze/737b5fd275342e6f.mp3",
+     "text": "Ué, voltou atrás? Pode voltar, eu não ligo não, viu?"
+    },
+    "26b8d2f5c3493f86": {
+     "file": "zeze/26b8d2f5c3493f86.mp3",
+     "text": "Ah, você desistiu? Vou aceitar, mas levo o troféu do sorvete!"
+    },
+    "4f6c91b0ef1d8a6b": {
+     "file": "zeze/4f6c91b0ef1d8a6b.mp3",
+     "text": "Ué, afogou! Seu rei não tem pra onde ir e nem tá em xeque. Empatou!"
+    },
+    "672389f1cfc33356": {
+     "file": "zeze/672389f1cfc33356.mp3",
+     "text": "De novo? Bora, que hoje eu não tenho compromisso."
+    },
+    "4146c74cd64072d9": {
+     "file": "zeze/4146c74cd64072d9.mp3",
+     "text": "Veio buscar o troco, é? Gosto assim!"
+    },
+    "24cd25dea2b2d443": {
+     "file": "zeze/24cd25dea2b2d443.mp3",
+     "text": "Agora é minha vez! Da outra eu tava distraído."
+    },
+    "5996a353ebc32d4c": {
+     "file": "zeze/5996a353ebc32d4c.mp3",
+     "text": "Rapaz, meu cafezinho já esfriou te esperando."
+    },
+    "42ee4e5edd98f39b": {
+     "file": "zeze/42ee4e5edd98f39b.mp3",
+     "text": "Alô? Terra chamando! Sua vez desde o século passado!"
+    },
+    "6921cf6109254c86": {
+     "file": "zeze/6921cf6109254c86.mp3",
+     "text": "Opa, xeque em mim? Que abuso!"
+    },
+    "dee8b4c8c7be16d3": {
+     "file": "zeze/dee8b4c8c7be16d3.mp3",
+     "text": "Ô, essa era minha de estimação!"
+    },
+    "e445f0ef2617db72": {
+     "file": "zeze/e445f0ef2617db72.mp3",
+     "text": "A rainha é minha! Segura o coração aí!"
+    },
+    "cfd5429fa81d967e": {
+     "file": "zeze/cfd5429fa81d967e.mp3",
+     "text": "Minha rainha não! Ela que mandava na casa!"
+    },
+    "4bef044f85773358": {
+     "file": "zeze/4bef044f85773358.mp3",
+     "text": "Peãozinho cresceu e virou gente grande!"
+    },
+    "957bf7d452f2ad05": {
+     "file": "zeze/957bf7d452f2ad05.mp3",
+     "text": "Olha o peãozinho virando doutor!"
+    },
+    "a03c83349f274995": {
+     "file": "zeze/a03c83349f274995.mp3",
+     "text": "Roque! Botei o rei na cama, bem protegido."
+    },
+    "555dbae16d9384c0": {
+     "file": "zeze/555dbae16d9384c0.mp3",
+     "text": "Fez o roque, hein? Escondeu o rei igual eu escondo doce."
+    },
+    "c228df799dce02c4": {
+     "file": "zeze/c228df799dce02c4.mp3",
+     "text": "Caraca! Você entregou a peça de propósito? Que jogada!"
+    },
+    "1131d14c35a3cfb5": {
+     "file": "zeze/1131d14c35a3cfb5.mp3",
+     "text": "De novo voltando? Isso aqui virou dança: um pra frente, um pra trás."
+    },
+    "d132e7bc5b65557f": {
+     "file": "zeze/d132e7bc5b65557f.mp3",
+     "text": "Já entendi, já entendi! Joga aí, rapaz!"
+    },
+    "c942bd21d5d7fa28": {
+     "file": "zeze/c942bd21d5d7fa28.mp3",
+     "text": "Ô, que isso, menino! Sua mãe sabe disso?"
+    },
+    "45fd67168f22201f": {
+     "file": "zeze/45fd67168f22201f.mp3",
+     "text": "Ah é? Então toma o meu, com juros de aposentado!"
+    },
+    "bd2a151ce2b7606f": {
+     "file": "zeze/bd2a151ce2b7606f.mp3",
+     "text": "Tá rindo de quê? Da minha careca?"
+    },
+    "c11aa6ccd3531329": {
+     "file": "zeze/c11aa6ccd3531329.mp3",
+     "text": "Obrigado, obrigado! Autógrafo só depois."
+    },
+    "75c641e4d528ae37": {
+     "file": "zeze/75c641e4d528ae37.mp3",
+     "text": "Opa, tudo bom? Eu continuo aqui, viu?"
+    },
+    "147bdddffd95c2b4": {
+     "file": "zeze/147bdddffd95c2b4.mp3",
+     "text": "Joinha! Gostei de você."
+    },
+    "15187b4e5b3a4f8d": {
+     "file": "zeze/15187b4e5b3a4f8d.mp3",
+     "text": "Calma, todo mundo erra. Eu erro o dia todo!"
+    },
+    "019d9f4e713186ed": {
+     "file": "zeze/019d9f4e713186ed.mp3",
+     "text": "Explodiu a cabeça? Cuidado pra não sujar meu tabuleiro!"
+    },
+    "ffca2d9d5c32c84a": {
+     "file": "zeze/ffca2d9d5c32c84a.mp3",
+     "text": "Que foi? Tem coisa no meu bigode?"
+    },
+    "a17d0f12655c2427": {
+     "file": "zeze/a17d0f12655c2427.mp3",
+     "text": "Também não sei, tô igual você."
+    },
+    "eede350179bef8e0": {
+     "file": "zeze/eede350179bef8e0.mp3",
+     "text": "Isso aí, concordando com o mais velho."
+    },
+    "dec362d168f74c66": {
+     "file": "zeze/dec362d168f74c66.mp3",
+     "text": "Não o quê? Eu nem perguntei nada!"
+    },
+    "9b9a651920f69eba": {
+     "file": "zeze/9b9a651920f69eba.mp3",
+     "text": "Pensando, é? Cuidado pra não gastar o queixo."
+    },
+    "4bead78c1f65bfcd": {
+     "file": "zeze/4bead78c1f65bfcd.mp3",
+     "text": "Ficou confuso? Bem-vindo ao meu mundo."
+    },
+    "d68fb457dbf1f27e": {
+     "file": "zeze/d68fb457dbf1f27e.mp3",
+     "text": "Boa! Estica que a coluna agradece."
+    },
+    "6b08dd02692a1859": {
+     "file": "zeze/6b08dd02692a1859.mp3",
+     "text": "Opa, divide esse cafezinho!"
+    },
+    "df96a89b7c37f8cc": {
+     "file": "zeze/df96a89b7c37f8cc.mp3",
+     "text": "Tá com pressa? Aposentado não tem hora!"
+    },
+    "0bb2abf940eb25d8": {
+     "file": "zeze/0bb2abf940eb25d8.mp3",
+     "text": "Para de batucar, senão eu puxo um samba!"
+    },
+    "6f8b59c0b8f85541": {
+     "file": "zeze/6f8b59c0b8f85541.mp3",
+     "text": "Que suspiro é esse? Saudade de quem?"
+    },
+    "9f0aa242f5a4b431": {
+     "file": "zeze/9f0aa242f5a4b431.mp3",
+     "text": "Aperta aqui! Jogo entre amigos."
+    },
+    "1c179583d1a8a12e": {
+     "file": "zeze/1c179583d1a8a12e.mp3",
+     "text": "E aí, campeão! Bora jogar sem pressa, que o calor tá de matar."
+    },
+    "b6941709d9b15fe4": {
+     "file": "zeze/b6941709d9b15fe4.mp3",
+     "text": "Peraí, peraí, esse cavalo tá me olhando torto..."
+    },
+    "636298a2ecddf87d": {
+     "file": "zeze/636298a2ecddf87d.mp3",
+     "text": "Esse passarinho ali tá de olho no meu pão, olha só!"
+    },
+    "25ef173a67005b35": {
+     "file": "zeze/25ef173a67005b35.mp3",
+     "text": "Isso aqui eu fiz de propósito, juro! Pelo menos acho que fiz."
+    },
+    "de1f9bb9cf51503e": {
+     "file": "zeze/de1f9bb9cf51503e.mp3",
+     "text": "Ih, deixou essa aí sem guarda nenhuma. Eu não vi nada, viu?"
+    },
+    "32bb4b33071a71c6": {
+     "file": "zeze/32bb4b33071a71c6.mp3",
+     "text": "Ó lá, que jogada bonita! Quase me derrubou da cadeira."
+    },
+    "b11f8ef0ecb9dd61": {
+     "file": "zeze/b11f8ef0ecb9dd61.mp3",
+     "text": "Eita, eu dei xeque? Ué, que sorte, hein!"
+    },
+    "279222c6112a4a93": {
+     "file": "zeze/279222c6112a4a93.mp3",
+     "text": "Essa eu comi com gosto, igual pão de queijo quentinho!"
+    },
+    "b8c8802c33dea307": {
+     "file": "zeze/b8c8802c33dea307.mp3",
+     "text": "Perdi! Mas foi uma partida gostosa demais, valeu a tarde."
+    },
+    "34b032354546fdec": {
+     "file": "zeze/34b032354546fdec.mp3",
+     "text": "Vitória do tiozão! Anota aí, isso vai pro livro de história."
+    },
+    "90b7392a987a1271": {
+     "file": "zeze/90b7392a987a1271.mp3",
+     "text": "Deu empate! Uma pena, eu já estava com o discurso pronto."
+    },
+    "f5ed293d90a5136a": {
+     "file": "zeze/f5ed293d90a5136a.mp3",
+     "text": "Bora sim! Empate com você é melhor que vitória sozinho."
+    },
+    "2b38570554ac36cc": {
+     "file": "zeze/2b38570554ac36cc.mp3",
+     "text": "Não, não! Eu tava quase ganhando, não posso parar agora."
+    },
+    "d93e1493fd0e1dd8": {
+     "file": "zeze/d93e1493fd0e1dd8.mp3",
+     "text": "Desfazer o lance? Esse é o meu segredo pra ganhar, sabia?"
+    },
+    "0d1b25530ef7a924": {
+     "file": "zeze/0d1b25530ef7a924.mp3",
+     "text": "Entendi, o calor pegou você também, né? Aceito a derrota."
+    },
+    "cad3fd8c4b3907f7": {
+     "file": "zeze/cad3fd8c4b3907f7.mp3",
+     "text": "Afogamento! Essa é a mágica do xadrez, ninguém ganha."
+    },
+    "4ed0530f5ec52702": {
+     "file": "zeze/4ed0530f5ec52702.mp3",
+     "text": "Voltou! Já arrumei as pecinhas, pode sentar."
+    },
+    "d853c655767a7282": {
+     "file": "zeze/d853c655767a7282.mp3",
+     "text": "Revanche? Cuidado que o tiozão tá embalado."
+    },
+    "eff13bb497fd1747": {
+     "file": "zeze/eff13bb497fd1747.mp3",
+     "text": "Revanche! Dessa vez eu vim com o óculos certo... se eu usasse óculos."
+    },
+    "7b31b0d3513a2220": {
+     "file": "zeze/7b31b0d3513a2220.mp3",
+     "text": "Se demorar mais um pouco eu tiro um cochilo aqui mesmo."
+    },
+    "dd923354ac9f0893": {
+     "file": "zeze/dd923354ac9f0893.mp3",
+     "text": "Minha barba cresceu três dedos. E eu nem tenho barba!"
+    },
+    "dc975841062c96a0": {
+     "file": "zeze/dc975841062c96a0.mp3",
+     "text": "Ai, meu rei! Deixa o velho em paz!"
+    },
+    "2bedca6331670a8e": {
+     "file": "zeze/2bedca6331670a8e.mp3",
+     "text": "Levou minha peça na cara dura, hein?"
+    },
+    "f5e899a6a1f9ad31": {
+     "file": "zeze/f5e899a6a1f9ad31.mp3",
+     "text": "Levei a dama! Hoje eu durmo sorrindo."
+    },
+    "e60f3c5a503043a7": {
+     "file": "zeze/e60f3c5a503043a7.mp3",
+     "text": "Ai, ai, ai, a dama foi embora. Que tragédia!"
+    },
+    "3876a8306a59064f": {
+     "file": "zeze/3876a8306a59064f.mp3",
+     "text": "Coroei! Esse peão é o orgulho do papai."
+    },
+    "e2c997f20d038771": {
+     "file": "zeze/e2c997f20d038771.mp3",
+     "text": "Ih, coroou. Agora o bicho vai pegar pro meu lado."
+    },
+    "6643a8d291f99523": {
+     "file": "zeze/6643a8d291f99523.mp3",
+     "text": "Vai pra casinha, meu rei, que aqui fora tá perigoso."
+    },
+    "3c8ce241c0a2bb3a": {
+     "file": "zeze/3c8ce241c0a2bb3a.mp3",
+     "text": "Trancou o rei em casa. Esperto!"
+    },
+    "f8322f7802570de1": {
+     "file": "zeze/f8322f7802570de1.mp3",
+     "text": "Pelamor, que lance de cinema foi esse?"
+    },
+    "1393f1ed7295c1bc": {
+     "file": "zeze/1393f1ed7295c1bc.mp3",
+     "text": "Já voltou tanto que eu tô até tonto!"
+    },
+    "3daa61043e01054d": {
+     "file": "zeze/3daa61043e01054d.mp3",
+     "text": "Repete mais uma que eu começo a cobrar ingresso."
+    },
+    "2e5f77026b34f4dd": {
+     "file": "zeze/2e5f77026b34f4dd.mp3",
+     "text": "Olha o respeito com os mais velhos, hein!"
+    },
+    "2c1fb2e59ef1c076": {
+     "file": "zeze/2c1fb2e59ef1c076.mp3",
+     "text": "Pediu, levou! Mas não conta pra minha mulher."
+    },
+    "d0812e6ad55fea2b": {
+     "file": "zeze/d0812e6ad55fea2b.mp3",
+     "text": "Hahaha, nem sei a piada, mas ri junto!"
+    },
+    "f2ab2244b8779eef": {
+     "file": "zeze/f2ab2244b8779eef.mp3",
+     "text": "Palmas pra mim? Até que enfim alguém reconhece!"
+    },
+    "63c342f6936df699": {
+     "file": "zeze/63c342f6936df699.mp3",
+     "text": "Oi pra você também, sumido!"
+    },
+    "c5d379a9cc42350c": {
+     "file": "zeze/c5d379a9cc42350c.mp3",
+     "text": "É nóis! Falei certo?"
+    },
+    "e83c41ae0388012d": {
+     "file": "zeze/e83c41ae0388012d.mp3",
+     "text": "Fez besteira, né? Eu vi, mas finjo que não."
+    },
+    "8b50eead2b057efc": {
+     "file": "zeze/8b50eead2b057efc.mp3",
+     "text": "Pois é, às vezes nem eu entendo o que eu faço."
+    },
+    "019ba7c2ab02b573": {
+     "file": "zeze/019ba7c2ab02b573.mp3",
+     "text": "Apontar é feio, meu filho!"
+    },
+    "feca17f76ab95ff6": {
+     "file": "zeze/feca17f76ab95ff6.mp3",
+     "text": "Vai saber, né? Coisas do xadrez."
+    },
+    "84d8a8b5541ecde4": {
+     "file": "zeze/84d8a8b5541ecde4.mp3",
+     "text": "Tamo de acordo, então!"
+    },
+    "45d73cb6b79832e9": {
+     "file": "zeze/45d73cb6b79832e9.mp3",
+     "text": "Balançando a cabeça pra mim? Teimoso!"
+    },
+    "74e5c2073ae100a8": {
+     "file": "zeze/74e5c2073ae100a8.mp3",
+     "text": "Ih, lá vem plano mirabolante."
+    },
+    "15e463211aab3a36": {
+     "file": "zeze/15e463211aab3a36.mp3",
+     "text": "Coça mesmo, que às vezes a ideia sai."
+    },
+    "e8a9f5c37c107608": {
+     "file": "zeze/e8a9f5c37c107608.mp3",
+     "text": "Se eu me esticar assim, não volto mais."
+    },
+    "58d9f101b6cacd5c": {
+     "file": "zeze/58d9f101b6cacd5c.mp3",
+     "text": "Toma devagar que tá quente, viu?"
+    },
+    "a32c1a44f9c65fed": {
+     "file": "zeze/a32c1a44f9c65fed.mp3",
+     "text": "Que horas são? Perdi meu programa?"
+    },
+    "2c2432cc0f58a629": {
+     "file": "zeze/2c2432cc0f58a629.mp3",
+     "text": "Calma, tô indo, tô indo!"
+    },
+    "b5a3213fcae9db12": {
+     "file": "zeze/b5a3213fcae9db12.mp3",
+     "text": "Ai, ai... suspira não, que ainda tem jogo."
+    },
+    "faf63479fe7cce4c": {
+     "file": "zeze/faf63479fe7cce4c.mp3",
+     "text": "Mão firme, hein? Gostei."
+    },
+    "5dc667e546dcd9c2": {
+     "file": "zeze/5dc667e546dcd9c2.mp3",
+     "text": "Opa, chegou o desafiante! Pode sentar, o banco é meu mas eu divido."
+    },
+    "212486e7b70dc596": {
+     "file": "zeze/212486e7b70dc596.mp3",
+     "text": "Calma, calma, minha cabeça tá fervendo com esse calor."
+    },
+    "24afe9870bc75c8a": {
+     "file": "zeze/24afe9870bc75c8a.mp3",
+     "text": "Quer um pedaço do meu sanduíche enquanto você pensa?"
+    },
+    "df46b87eab423e3b": {
+     "file": "zeze/df46b87eab423e3b.mp3",
+     "text": "Olha eu aí, arrasando! Minha mulher nunca acredita quando conto."
+    },
+    "d5ab3a6da0348df0": {
+     "file": "zeze/d5ab3a6da0348df0.mp3",
+     "text": "Olha lá! Essa jogada foi mais arriscada que atravessar a rua correndo."
+    },
+    "606bee734173de4c": {
+     "file": "zeze/606bee734173de4c.mp3",
+     "text": "Bem pensado, meu filho! Assim eu fico com medo."
+    },
+    "5ff87b8b1dd8d558": {
+     "file": "zeze/5ff87b8b1dd8d558.mp3",
+     "text": "Xeque! Olha a cara do seu rei, coitado, tá assustado."
+    },
+    "e41a6926f78036f5": {
+     "file": "zeze/e41a6926f78036f5.mp3",
+     "text": "Adeus, cavalinho! Você não vai mais pular por aqui."
+    },
+    "8bf3f81df0ffa45c": {
+     "file": "zeze/8bf3f81df0ffa45c.mp3",
+     "text": "Me pegou, viu? Você joga bem, mas eu ainda ganho no sorvete."
+    },
+    "33c67f95cafef6b6": {
+     "file": "zeze/33c67f95cafef6b6.mp3",
+     "text": "Ganhei, ganhei! Você me deixou jogar de bonzinho, né?"
+    },
+    "528d0186f2dc05cf": {
+     "file": "zeze/528d0186f2dc05cf.mp3",
+     "text": "Ninguém ganhou, mas o sorvete continua valendo pra nós dois."
+    },
+    "a3dd159d8c1a00c8": {
+     "file": "zeze/a3dd159d8c1a00c8.mp3",
+     "text": "Combinado, empatamos! Vou pegar um suco pra nós."
+    },
+    "75a366c41b68f139": {
+     "file": "zeze/75a366c41b68f139.mp3",
+     "text": "Empate? Ah, não, esse jogo ainda tem muita história pela frente."
+    },
+    "2ec8d005c4c11fa8": {
+     "file": "zeze/2ec8d005c4c11fa8.mp3",
+     "text": "Volta aí então! Eu já tinha até gostado da outra jogada."
+    },
+    "f83149d75590dd44": {
+     "file": "zeze/f83149d75590dd44.mp3",
+     "text": "Desistiu? Tudo bem, a gente marca outra partida, combinado?"
+    },
+    "e3b6598efaf5d6ff": {
+     "file": "zeze/e3b6598efaf5d6ff.mp3",
+     "text": "Afogou o rei, coitado. Nem uma boia ajudava."
+    },
+    "9e4a8f35b40aab1c": {
+     "file": "zeze/9e4a8f35b40aab1c.mp3",
+     "text": "Tá escolhendo lance ou escolhendo casamento?"
+    },
+    "f782d4dca354b121": {
+     "file": "zeze/f782d4dca354b121.mp3",
+     "text": "Vou chamar o bombeiro, acho que você travou."
+    },
+    "101fc06b40b563f0": {
+     "file": "zeze/101fc06b40b563f0.mp3",
+     "text": "Xeque? Calma que eu tiro ele daí rapidinho."
+    },
+    "629929528b79327d": {
+     "file": "zeze/629929528b79327d.mp3",
+     "text": "Ai, doeu no bolso essa."
+    },
+    "edce4d3286a5ffe9": {
+     "file": "zeze/edce4d3286a5ffe9.mp3",
+     "text": "Tchau, rainha! Manda lembrança pro pessoal."
+    },
+    "50ed88a372ed5b32": {
+     "file": "zeze/50ed88a372ed5b32.mp3",
+     "text": "Levou minha rainha? Agora ficou pessoal!"
+    },
+    "10a4512aaa23cd4b": {
+     "file": "zeze/10a4512aaa23cd4b.mp3",
+     "text": "Chegou lá no fim! Esse peão andou mais que eu."
+    },
+    "f465c2b3a18af36e": {
+     "file": "zeze/f465c2b3a18af36e.mp3",
+     "text": "Isso é coisa de grande mestre! Você treinou escondido!"
+    },
+    "d868fbe228c7e65f": {
+     "file": "zeze/d868fbe228c7e65f.mp3",
+     "text": "Quer jogar com as duas cores de uma vez? Hahaha."
+    },
+    "d039ae9020685297": {
+     "file": "zeze/d039ae9020685297.mp3",
+     "text": "Que dedo feio! Guarda isso e mexe uma peça."
+    },
+    "3a4ce570780b3951": {
+     "file": "zeze/3a4ce570780b3951.mp3",
+     "text": "Ri agora, que depois quem ri é o tiozão."
+    },
+    "3fba22f8e4a52985": {
+     "file": "zeze/3fba22f8e4a52985.mp3",
+     "text": "Tá vendo essa sombra? Foi aqui que eu ganhei meu primeiro torneio."
+    },
+    "0aa41fef9fb331ee": {
+     "file": "zeze/0aa41fef9fb331ee.mp3",
+     "text": "Vou olhar essa torre de novo... será que ela tá sozinha mesmo?"
+    },
+    "16e496ab1632c23c": {
+     "file": "zeze/16e496ab1632c23c.mp3",
+     "text": "Cadê o vendedor de caldo de cana? Já tô com sede de ganhar."
+    },
+    "c70cb913008005d6": {
+     "file": "zeze/c70cb913008005d6.mp3",
+     "text": "Peguei você nessa! Ou fui eu que me enganei? Hahaha."
+    },
+    "9c08baedaee84726": {
+     "file": "zeze/9c08baedaee84726.mp3",
+     "text": "Ué, achei que você ia fazer outra coisa... mas tudo bem, eu aceito!"
+    },
+    "a0b5e872ddd30d8f": {
+     "file": "zeze/a0b5e872ddd30d8f.mp3",
+     "text": "Essa eu não vi chegando, de verdade. Parabéns!"
+    },
+    "460be4de087cd915": {
+     "file": "zeze/460be4de087cd915.mp3",
+     "text": "Xeque! Vai ter que sair daí, meu amigo, senão eu fico com dó."
+    },
+    "f7404c07e0b9e03a": {
+     "file": "zeze/f7404c07e0b9e03a.mp3",
+     "text": "Pronto, levei! Vou guardar ela de lembrança."
+    },
+    "3c59339f5096addc": {
+     "file": "zeze/3c59339f5096addc.mp3",
+     "text": "Eita, esse rei já era. Quer outra? Revanche é de graça!"
+    },
+    "0d73decaccaa174b": {
+     "file": "zeze/0d73decaccaa174b.mp3",
+     "text": "Opa, deu certo! Agora você me paga o sorvete, combinado?"
+    },
+    "37550e20b7700c55": {
+     "file": "zeze/37550e20b7700c55.mp3",
+     "text": "Empate, meu amigo. Igual feijão com arroz: combinam bem."
+    },
+    "0938f9bd9fc8c56e": {
+     "file": "zeze/0938f9bd9fc8c56e.mp3",
+     "text": "Aceito, senão eu fico com dó de você perder no fim."
+    },
+    "284272abcfa561d2": {
+     "file": "zeze/284272abcfa561d2.mp3",
+     "text": "Imagina! Tô com a cabeça cheia de ideia, não vou desistir."
+    },
+    "e879c869bba46908": {
+     "file": "zeze/e879c869bba46908.mp3",
+     "text": "Pode desfazer, mas eu não vou facilitar pra você, ó."
+    },
+    "dfbd76f2543780b9": {
+     "file": "zeze/dfbd76f2543780b9.mp3",
+     "text": "Pode deixar, nem queria ganhar assim, de graça."
+    },
+    "4537d72af29098c7": {
+     "file": "zeze/4537d72af29098c7.mp3",
+     "text": "Se eu morrer de velho, a vitória fica pra minha família, hein."
+    },
+    "17d15b03050877a4": {
+     "file": "zeze/17d15b03050877a4.mp3",
+     "text": "Eita, mexeu no meu rei, mexeu comigo!"
+    },
+    "0a05495e8da0a771": {
+     "file": "zeze/0a05495e8da0a771.mp3",
+     "text": "Tudo bem, eu tinha peça sobrando mesmo... acho."
+    },
+    "fd0ed77edd039d4f": {
+     "file": "zeze/fd0ed77edd039d4f.mp3",
+     "text": "Boa tarde! Eu sou meio lento, mas quando ataco, cuidado!"
+    },
+    "69227cf692f1ba71": {
+     "file": "zeze/69227cf692f1ba71.mp3",
+     "text": "Esse lance é ousado, igual o meu bolo de fubá no domingo!"
+    },
+    "16f8b615ad159f86": {
+     "file": "zeze/16f8b615ad159f86.mp3",
+     "text": "Eu já contei as nuvens todas. Deu catorze. Sua vez!"
+    },
+    "04126987574e2f42": {
+     "file": "zeze/04126987574e2f42.mp3",
+     "text": "Tá vendo? Até um tiozão enferrujado acerta de vez em quando!"
+    },
+    "c1e1b7f6efdb3939": {
+     "file": "zeze/c1e1b7f6efdb3939.mp3",
+     "text": "Opa, essa foi um presente. Não vou reclamar, não."
+    },
+    "16e88b1b3b3201cc": {
+     "file": "zeze/16e88b1b3b3201cc.mp3",
+     "text": "Nossa, que lance! Vou até anotar no caderninho."
+    },
+    "9130cff3eca3aeb6": {
+     "file": "zeze/9130cff3eca3aeb6.mp3",
+     "text": "Xeque! Não fica bravo, é só o jogo, viu?"
+    },
+    "c22f0f2cb57ac8ab": {
+     "file": "zeze/c22f0f2cb57ac8ab.mp3",
+     "text": "Ih, essa era importante? Tarde demais, já foi embora."
+    },
+    "c822e71bd6433584": {
+     "file": "zeze/c822e71bd6433584.mp3",
+     "text": "Acabou, e eu nem vi chegar. Quer um café pra comemorar?"
+    },
+    "687fe9201f4532eb": {
+     "file": "zeze/687fe9201f4532eb.mp3",
+     "text": "Eu sabia que ia dar! Mais ou menos, pelo menos."
+    },
+    "be3a2bf25dca471f": {
+     "file": "zeze/be3a2bf25dca471f.mp3",
+     "text": "Taí um empate que eu aceito de bom grado, ufa!"
+    },
+    "5359d9ea96fe17ff": {
+     "file": "zeze/5359d9ea96fe17ff.mp3",
+     "text": "Eu topo, meu filho. Empate também tem a sua graça."
+    },
+    "50b0de6b02e5bf8a": {
+     "file": "zeze/50b0de6b02e5bf8a.mp3",
+     "text": "Recuso, sim senhor! Deixa eu pensar mais um pouquinho."
+    },
+    "2d72a3be94f0ce5b": {
+     "file": "zeze/2d72a3be94f0ce5b.mp3",
+     "text": "Ah, quer voltar? Tudo bem, a gente recomeça com a mesma calma."
+    },
+    "37ed61f7d67cae7c": {
+     "file": "zeze/37ed61f7d67cae7c.mp3",
+     "text": "Aceito sim, meu amigo. Foi um prazer jogar com você hoje."
+    },
+    "c52933a7bc8c6e7e": {
+     "file": "zeze/c52933a7bc8c6e7e.mp3",
+     "text": "Vamos nessa! Se eu ganhar, você me paga um sorvete, combinado?"
+    },
+    "89ffc2f10994c3b6": {
+     "file": "zeze/89ffc2f10994c3b6.mp3",
+     "text": "Tô na dúvida entre dois lances, e os dois são bonitos, viu?"
+    },
+    "79ba732621318973": {
+     "file": "zeze/79ba732621318973.mp3",
+     "text": "Caraca, você jogou demais!"
+    },
+    "c73f4e7359d123a8": {
+     "file": "zeze/c73f4e7359d123a8.mp3",
+     "text": "Xeque-mate! Segura essa, meu filho!"
+    },
+    "c9aec837912cc62a": {
+     "file": "zeze/c9aec837912cc62a.mp3",
+     "text": "Xeque-mate em mim? Ô loco, que pancada bonita!"
+    },
+    "3feb49dd87ddfbbc": {
+     "file": "zeze/3feb49dd87ddfbbc.mp3",
+     "text": "É mate! Pode chorar no meu ombro, que ele é largo."
+    },
+    "7e03541a27f53b5f": {
+     "file": "zeze/7e03541a27f53b5f.mp3",
+     "text": "Menino, isso foi coisa de campeão. Me ensina depois?"
+    },
+    "a3afb0f828f5fcc5": {
+     "file": "zeze/a3afb0f828f5fcc5.mp3",
+     "text": "Tô de boca aberta. Vou contar pra praça inteira que você me deu uma surra."
+    }
+   }
+  },
+  "camila": {
+   "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+   "voiceName": "Raquel - For Conversational",
+   "lines": {
+    "2a40bac4670dc28b": {
+     "file": "camila/2a40bac4670dc28b.mp3",
+     "text": "Oi! Tudo bem? Vamos fazer uma partida bem bonita, né?"
+    },
+    "784deaa6804932c3": {
+     "file": "camila/784deaa6804932c3.mp3",
+     "text": "Deixa eu ver com calma... tem alguma coisa escondida aqui."
+    },
+    "1883de7efb9cf8df": {
+     "file": "camila/1883de7efb9cf8df.mp3",
+     "text": "Hm, você tá pensando muito? Eu também, mas de outro jeito."
+    },
+    "71c1c8cfbc6fa1dc": {
+     "file": "camila/71c1c8cfbc6fa1dc.mp3",
+     "text": "Essa foi bem pensada, até eu gostei dela!"
+    },
+    "49aaab3bcc15598c": {
+     "file": "camila/49aaab3bcc15598c.mp3",
+     "text": "Ops, essa peça ficou um pouco desprotegida, né?"
+    },
+    "3179180b8e89cf6a": {
+     "file": "camila/3179180b8e89cf6a.mp3",
+     "text": "Ah, que jogada boa! Eu não vi isso chegando, parabéns!"
+    },
+    "a01e464f5d9dedac": {
+     "file": "camila/a01e464f5d9dedac.mp3",
+     "text": "Xeque! Agora você vai ter que se mexer, hein."
+    },
+    "56cb8ea72c170522": {
+     "file": "camila/56cb8ea72c170522.mp3",
+     "text": "Peguei sua peça! Uma pequena vitória, mas é vitória."
+    },
+    "6a04ff655690ee28": {
+     "file": "camila/6a04ff655690ee28.mp3",
+     "text": "Ah, você ganhou essa! Tudo bem, vou aprender com isso."
+    },
+    "e7e56b6cc4c8bc71": {
+     "file": "camila/e7e56b6cc4c8bc71.mp3",
+     "text": "Ganhei! Hahaha, que alegria, não esperava tanto."
+    },
+    "46e66fb99efbb6a8": {
+     "file": "camila/46e66fb99efbb6a8.mp3",
+     "text": "Empate! Foi uma partida equilibrada, adorei."
+    },
+    "716aaa34bc342e77": {
+     "file": "camila/716aaa34bc342e77.mp3",
+     "text": "Aceito o empate! Foi um jogo bem disputado."
+    },
+    "0dd90b3757db1b18": {
+     "file": "camila/0dd90b3757db1b18.mp3",
+     "text": "Não, obrigada! Ainda acho que tem jogo pela frente."
+    },
+    "dcea7c53ce5c477a": {
+     "file": "camila/dcea7c53ce5c477a.mp3",
+     "text": "Tudo bem, pode voltar. Quero ver a melhor opção mesmo."
+    },
+    "49cf669c552b204d": {
+     "file": "camila/49cf669c552b204d.mp3",
+     "text": "Entendi, você desistiu. Foi uma boa partida, obrigada!"
+    },
+    "5f0d7d73337717e6": {
+     "file": "camila/5f0d7d73337717e6.mp3",
+     "text": "Ih, afogamento! O rei ficou sem casa pra ir. Empate!"
+    },
+    "f9ad30841f62be6b": {
+     "file": "camila/f9ad30841f62be6b.mp3",
+     "text": "Outra? Adoro! Vamos lá."
+    },
+    "2a62fad6e0a9a397": {
+     "file": "camila/2a62fad6e0a9a397.mp3",
+     "text": "Quer revanche? Justo. Mas não vou aliviar!"
+    },
+    "a8997fbc38c5f2ef": {
+     "file": "camila/a8997fbc38c5f2ef.mp3",
+     "text": "Agora eu quero o troco, tá? Hahaha."
+    },
+    "d8a2b755422e431a": {
+     "file": "camila/d8a2b755422e431a.mp3",
+     "text": "Tá tudo bem aí? Faz um tempinho já."
+    },
+    "2bce4a3fb2568d12": {
+     "file": "camila/2bce4a3fb2568d12.mp3",
+     "text": "Ei, você foi buscar um lanche e não me avisou?"
+    },
+    "92ea02465184b587": {
+     "file": "camila/92ea02465184b587.mp3",
+     "text": "Opa, xeque! Calma, eu resolvo."
+    },
+    "6fc378adee5ee806": {
+     "file": "camila/6fc378adee5ee806.mp3",
+     "text": "Ai, essa vai fazer falta."
+    },
+    "6075d92d93b0fffe": {
+     "file": "camila/6075d92d93b0fffe.mp3",
+     "text": "Peguei a dama! Ai, desculpa a empolgação."
+    },
+    "21ca11a5a3d34426": {
+     "file": "camila/21ca11a5a3d34426.mp3",
+     "text": "Não acredito, minha dama!"
+    },
+    "a448971f40b7dcec": {
+     "file": "camila/a448971f40b7dcec.mp3",
+     "text": "Meu peão chegou! Promoção merecida."
+    },
+    "bc2ed0519564ab00": {
+     "file": "camila/bc2ed0519564ab00.mp3",
+     "text": "Coroou! Esse peão foi longe, hein."
+    },
+    "6958378be5d16bde": {
+     "file": "camila/6958378be5d16bde.mp3",
+     "text": "Rocando. Primeiro a segurança!"
+    },
+    "0959a9a7f343d738": {
+     "file": "camila/0959a9a7f343d738.mp3",
+     "text": "Bom roque. Rei protegido é meio caminho andado."
+    },
+    "c5bae6f8286ace17": {
+     "file": "camila/c5bae6f8286ace17.mp3",
+     "text": "Para tudo! Que sacrifício incrível!"
+    },
+    "7a0abaa2a2f95055": {
+     "file": "camila/7a0abaa2a2f95055.mp3",
+     "text": "De novo? Daqui a pouco vou querer voltar lances também, hein."
+    },
+    "45ee2e1e802423bd": {
+     "file": "camila/45ee2e1e802423bd.mp3",
+     "text": "Tá bom, já vi! Agora joga, vai."
+    },
+    "90df9aa573ecc60a": {
+     "file": "camila/90df9aa573ecc60a.mp3",
+     "text": "Ei! Que feio! Hahaha, não acredito."
+    },
+    "65396ed2575d1c5f": {
+     "file": "camila/65396ed2575d1c5f.mp3",
+     "text": "De novo? Tsc, tsc. Que coisa feia."
+    },
+    "d5dad7b16e0fb634": {
+     "file": "camila/d5dad7b16e0fb634.mp3",
+     "text": "Do que você tá rindo? Conta!"
+    },
+    "c85b330744354e56": {
+     "file": "camila/c85b330744354e56.mp3",
+     "text": "Obrigada! Que gentileza."
+    },
+    "7b866ebf4c7e6592": {
+     "file": "camila/7b866ebf4c7e6592.mp3",
+     "text": "Oi! Tô te vendo."
+    },
+    "b754c832aad3ee4d": {
+     "file": "camila/b754c832aad3ee4d.mp3",
+     "text": "Valeu! Pra você também."
+    },
+    "532d1a23dcdde9a4": {
+     "file": "camila/532d1a23dcdde9a4.mp3",
+     "text": "Calma, acontece com todo mundo."
+    },
+    "e436e199cad58a0e": {
+     "file": "camila/e436e199cad58a0e.mp3",
+     "text": "Também fiquei assim com essa posição!"
+    },
+    "43d231db1002c488": {
+     "file": "camila/43d231db1002c488.mp3",
+     "text": "Eu? O que foi que eu fiz?"
+    },
+    "edfa9faeb62bd43b": {
+     "file": "camila/edfa9faeb62bd43b.mp3",
+     "text": "Pois é, vai saber."
+    },
+    "93066c3b57f61bb2": {
+     "file": "camila/93066c3b57f61bb2.mp3",
+     "text": "Combinado então!"
+    },
+    "bcaac701ec2b1ab2": {
+     "file": "camila/bcaac701ec2b1ab2.mp3",
+     "text": "Não concorda? Me mostra no tabuleiro."
+    },
+    "10a129826ff4ae37": {
+     "file": "camila/10a129826ff4ae37.mp3",
+     "text": "Lá vem plano. Já tô de olho."
+    },
+    "cb2afa270e1db8f0": {
+     "file": "camila/cb2afa270e1db8f0.mp3",
+     "text": "Posição confusa, né? Também acho."
+    },
+    "d5af9c1164e030d2": {
+     "file": "camila/d5af9c1164e030d2.mp3",
+     "text": "Boa ideia, vou alongar junto."
+    },
+    "828fdd4a1faad4d9": {
+     "file": "camila/828fdd4a1faad4d9.mp3",
+     "text": "Hidratação em primeiro lugar!"
+    },
+    "5222c247026b5620": {
+     "file": "camila/5222c247026b5620.mp3",
+     "text": "Tá com compromisso? Então joga rapidinho."
+    },
+    "a99e689e05333593": {
+     "file": "camila/a99e689e05333593.mp3",
+     "text": "Tô indo, não precisa apressar!"
+    },
+    "d5ed326c3dd1d5b7": {
+     "file": "camila/d5ed326c3dd1d5b7.mp3",
+     "text": "Que suspiro! Tá difícil aí?"
+    },
+    "6b6fefd2a89864cb": {
+     "file": "camila/6b6fefd2a89864cb.mp3",
+     "text": "Boa sorte pra nós!"
+    },
+    "0da4fe45daeaa7ec": {
+     "file": "camila/0da4fe45daeaa7ec.mp3",
+     "text": "Olá! Obrigada por aceitar o desafio. Bora jogar!"
+    },
+    "79e99820258d5fcf": {
+     "file": "camila/79e99820258d5fcf.mp3",
+     "text": "Hmm, esse lance precisa de cuidado. Vou calcular mais um pouco."
+    },
+    "cc68935cd0395efb": {
+     "file": "camila/cc68935cd0395efb.mp3",
+     "text": "Olha, um cachorro passando ali. Que fofo, né?"
+    },
+    "46e0e4149ab75869": {
+     "file": "camila/46e0e4149ab75869.mp3",
+     "text": "Acho que essa jogada vai me render bastante coisa."
+    },
+    "e33fe4ef3bebef84": {
+     "file": "camila/e33fe4ef3bebef84.mp3",
+     "text": "Hm, você deixou uma brecha aí. Não é sua melhor jogada."
+    },
+    "1580cda71ac9d9d0": {
+     "file": "camila/1580cda71ac9d9d0.mp3",
+     "text": "Uau, muito bem! Essa foi elegante demais."
+    },
+    "820a4fecb3b42e1d": {
+     "file": "camila/820a4fecb3b42e1d.mp3",
+     "text": "Xeque! Olha só, o seu rei tá com pressa de sair daí."
+    },
+    "56825849d44470ca": {
+     "file": "camila/56825849d44470ca.mp3",
+     "text": "Ah, essa era importante. Obrigada, foi bom pegar."
+    },
+    "0862479e16d05b91": {
+     "file": "camila/0862479e16d05b91.mp3",
+     "text": "Perdi! Mas adorei a partida, foi muito bom jogar."
+    },
+    "07b54b1fdedcdb22": {
+     "file": "camila/07b54b1fdedcdb22.mp3",
+     "text": "Vitória! Obrigada pela partida, foi muito legal."
+    },
+    "74ddd294b2180867": {
+     "file": "camila/74ddd294b2180867.mp3",
+     "text": "Deu empate! Você jogou muito bem, parabéns."
+    },
+    "84d5166bb28ceeb6": {
+     "file": "camila/84d5166bb28ceeb6.mp3",
+     "text": "Pode ser, aceito sim. Foi uma partida bem difícil."
+    },
+    "308258b353150594": {
+     "file": "camila/308258b353150594.mp3",
+     "text": "Prefiro continuar, ainda tenho ideias pra testar."
+    },
+    "71e7b82d72194166": {
+     "file": "camila/71e7b82d72194166.mp3",
+     "text": "Ah, voltou atrás? Sem problema, faz parte do aprendizado."
+    },
+    "6225c6a61ad4420d": {
+     "file": "camila/6225c6a61ad4420d.mp3",
+     "text": "Ok, aceito a desistência. Você jogou muito bem."
+    },
+    "217cca2f692c8baa": {
+     "file": "camila/217cca2f692c8baa.mp3",
+     "text": "Deu afogado! Essa escapou pelos dedos de alguém."
+    },
+    "9c91711757475dca": {
+     "file": "camila/9c91711757475dca.mp3",
+     "text": "Oi de novo! Já estou aquecida."
+    },
+    "94bbe6e1601cd8ae": {
+     "file": "camila/94bbe6e1601cd8ae.mp3",
+     "text": "Voltou com sede de vitória, né? Bora."
+    },
+    "08d55691bd809fca": {
+     "file": "camila/08d55691bd809fca.mp3",
+     "text": "Revanche! Passei a última jogada inteira na cabeça."
+    },
+    "519ff2f046b1e0c7": {
+     "file": "camila/519ff2f046b1e0c7.mp3",
+     "text": "Vou aproveitar pra me alongar enquanto você decide."
+    },
+    "8cfbba718c1097f4": {
+     "file": "camila/8cfbba718c1097f4.mp3",
+     "text": "Daqui a pouco escurece e a gente joga com a lanterna do celular."
+    },
+    "a10edac800efead1": {
+     "file": "camila/a10edac800efead1.mp3",
+     "text": "Boa, me pegou desprevenida com esse xeque."
+    },
+    "eaf1a26d75dc4222": {
+     "file": "camila/eaf1a26d75dc4222.mp3",
+     "text": "Levou! Tá bom, eu mereci."
+    },
+    "856fdfbc9058eb4f": {
+     "file": "camila/856fdfbc9058eb4f.mp3",
+     "text": "A rainha veio comigo! Isso muda tudo."
+    },
+    "33e6d3e3246f7442": {
+     "file": "camila/33e6d3e3246f7442.mp3",
+     "text": "Ai, doeu. Sem a rainha vai ser luta."
+    },
+    "93adb8f6c3e3feff": {
+     "file": "camila/93adb8f6c3e3feff.mp3",
+     "text": "Coroado! Isso é o que eu chamo de crescer na carreira."
+    },
+    "c5df9630e31917cf": {
+     "file": "camila/c5df9630e31917cf.mp3",
+     "text": "Ih, peça nova no tabuleiro. Preciso me virar."
+    },
+    "482e034619a70533": {
+     "file": "camila/482e034619a70533.mp3",
+     "text": "Rei guardado, agora dá pra atacar."
+    },
+    "eec104cde8abf0f6": {
+     "file": "camila/eec104cde8abf0f6.mp3",
+     "text": "Você rocou na hora certa."
+    },
+    "9270dc49a68fd8a8": {
+     "file": "camila/9270dc49a68fd8a8.mp3",
+     "text": "Uau, você ofereceu a peça e eu nem sei se posso aceitar. Genial."
+    },
+    "067ec55bc34b771e": {
+     "file": "camila/067ec55bc34b771e.mp3",
+     "text": "Já são vários! Confia mais no seu lance."
+    },
+    "d910f4449bb4c4f7": {
+     "file": "camila/d910f4449bb4c4f7.mp3",
+     "text": "Hahaha, você não cansa, né?"
+    },
+    "3c4fe96bd9d8e424": {
+     "file": "camila/3c4fe96bd9d8e424.mp3",
+     "text": "Nossa, que mal-educado! Vou responder no tabuleiro."
+    },
+    "2f3e002bb953d170": {
+     "file": "camila/2f3e002bb953d170.mp3",
+     "text": "Pode guardar o dedo, eu prefiro ganhar de você."
+    },
+    "86f7a3b92abf407a": {
+     "file": "camila/86f7a3b92abf407a.mp3",
+     "text": "Hahaha, sua risada é contagiante."
+    },
+    "b1d07ed5cd0e624a": {
+     "file": "camila/b1d07ed5cd0e624a.mp3",
+     "text": "Palmas? Aceito com muito gosto!"
+    },
+    "39d122a48fe8f8eb": {
+     "file": "camila/39d122a48fe8f8eb.mp3",
+     "text": "Tchauzinho! Mas não vai embora, hein."
+    },
+    "ba6d7826e41ed433": {
+     "file": "camila/ba6d7826e41ed433.mp3",
+     "text": "Joinha recebido!"
+    },
+    "3ca2c7f178484076": {
+     "file": "camila/3ca2c7f178484076.mp3",
+     "text": "Ih, percebeu agora, né?"
+    },
+    "42343f30a7491a93": {
+     "file": "camila/42343f30a7491a93.mp3",
+     "text": "Explodiu? Respira, respira."
+    },
+    "5034ac7f059307b0": {
+     "file": "camila/5034ac7f059307b0.mp3",
+     "text": "Tá me desafiando? Aceito!"
+    },
+    "ce3748c116e61d7e": {
+     "file": "camila/ce3748c116e61d7e.mp3",
+     "text": "Sem ideia? Tudo bem, improvisa."
+    },
+    "f797e41ae43230e7": {
+     "file": "camila/f797e41ae43230e7.mp3",
+     "text": "Também acho."
+    },
+    "b518dcc26e18d61b": {
+     "file": "camila/b518dcc26e18d61b.mp3",
+     "text": "Que foi, não gostou?"
+    },
+    "a2ddcfe9db1f041e": {
+     "file": "camila/a2ddcfe9db1f041e.mp3",
+     "text": "Pensando fundo, hein? Respeito."
+    },
+    "b7fc9d37d1860320": {
+     "file": "camila/b7fc9d37d1860320.mp3",
+     "text": "Coçou a cabeça, sinal de que apertei bem."
+    },
+    "6d2798ff9859ebea": {
+     "file": "camila/6d2798ff9859ebea.mp3",
+     "text": "Alongar ajuda a pensar, sabia?"
+    },
+    "61626129a0e46e76": {
+     "file": "camila/61626129a0e46e76.mp3",
+     "text": "Traz um pra mim na próxima."
+    },
+    "130c224301aae600": {
+     "file": "camila/130c224301aae600.mp3",
+     "text": "Calma, pensar bem leva tempo."
+    },
+    "6f4986d5b3d9e712": {
+     "file": "camila/6f4986d5b3d9e712.mp3",
+     "text": "Batucada de ansiedade? Entendo."
+    },
+    "08aed9f8776b0d29": {
+     "file": "camila/08aed9f8776b0d29.mp3",
+     "text": "Ânimo, ainda tem muito jogo."
+    },
+    "9a6bc4fa221a28a1": {
+     "file": "camila/9a6bc4fa221a28a1.mp3",
+     "text": "Aperto de mão aceito. Jogo limpo!"
+    },
+    "3cd182a23c03755f": {
+     "file": "camila/3cd182a23c03755f.mp3",
+     "text": "Oi, que bom te ver aqui. Espero que você esteja preparado!"
+    },
+    "e62c368d8d1699b4": {
+     "file": "camila/e62c368d8d1699b4.mp3",
+     "text": "Espera, acho que tem uma ameaça aqui. Deixa eu checar."
+    },
+    "5e6049a8ac3d1f5f": {
+     "file": "camila/5e6049a8ac3d1f5f.mp3",
+     "text": "Acho que o vendedor da barraquinha tá com bastante fila hoje."
+    },
+    "7b17912a09038789": {
+     "file": "camila/7b17912a09038789.mp3",
+     "text": "Boa! Acabei de ver uma ideia que vai funcionar."
+    },
+    "f61bc56f35ead818": {
+     "file": "camila/f61bc56f35ead818.mp3",
+     "text": "Acho que essa peça ficou sozinha demais. Cuidado!"
+    },
+    "89513359ce2a026e": {
+     "file": "camila/89513359ce2a026e.mp3",
+     "text": "Boa! Você me pegou nessa, adorei a ideia."
+    },
+    "70d3a647df2f8568": {
+     "file": "camila/70d3a647df2f8568.mp3",
+     "text": "Xeque! Não esquece de proteger o rei, tá?"
+    },
+    "64f6761eee79c849": {
+     "file": "camila/64f6761eee79c849.mp3",
+     "text": "Capturei! Agora o tabuleiro tá mais leve pra mim."
+    },
+    "a5b909394a345ce4": {
+     "file": "camila/a5b909394a345ce4.mp3",
+     "text": "Ai, essa foi difícil. Você joga muito bem, parabéns!"
+    },
+    "60a158501ec9fccb": {
+     "file": "camila/60a158501ec9fccb.mp3",
+     "text": "Ganhei! Acho que a minha estratégia funcionou direitinho."
+    },
+    "a14a6d6b2d355a92": {
+     "file": "camila/a14a6d6b2d355a92.mp3",
+     "text": "Empate, que legal! Nenhum de nós deixou o outro escapar."
+    },
+    "e65cbabdcf4d03cc": {
+     "file": "camila/e65cbabdcf4d03cc.mp3",
+     "text": "Combinado, empate. Você jogou muito bem."
+    },
+    "b26fcb8bebfe5e38": {
+     "file": "camila/b26fcb8bebfe5e38.mp3",
+     "text": "Ainda não, quero ver onde essa posição chega."
+    },
+    "d8f1991342b43b4e": {
+     "file": "camila/d8f1991342b43b4e.mp3",
+     "text": "Pode desfazer, eu entendo. Todo mundo erra às vezes."
+    },
+    "5a2dc6a5cc54d8e8": {
+     "file": "camila/5a2dc6a5cc54d8e8.mp3",
+     "text": "Tudo bem, você se esforçou. Vamos jogar de novo outro dia?"
+    },
+    "7dfc3df366574bca": {
+     "file": "camila/7dfc3df366574bca.mp3",
+     "text": "Afogou! Sem xeque e sem lance, vale meio ponto pra cada."
+    },
+    "a39eace9e87f00e0": {
+     "file": "camila/a39eace9e87f00e0.mp3",
+     "text": "Se travou, respira fundo e olha o tabuleiro inteiro."
+    },
+    "f38937989e8b9b23": {
+     "file": "camila/f38937989e8b9b23.mp3",
+     "text": "Pisca duas vezes se você ainda está aí!"
+    },
+    "fc146f3b97e6721e": {
+     "file": "camila/fc146f3b97e6721e.mp3",
+     "text": "Ai, meu rei! Tá ficando animado."
+    },
+    "6ad63145d13c472a": {
+     "file": "camila/6ad63145d13c472a.mp3",
+     "text": "Hum, perdi essa. Vou compensar."
+    },
+    "81d42f00b159d07b": {
+     "file": "camila/81d42f00b159d07b.mp3",
+     "text": "Dama capturada! Meu coração disparou."
+    },
+    "9011413a1c629663": {
+     "file": "camila/9011413a1c629663.mp3",
+     "text": "Poxa, minha dama se foi. Mas eu não desisto!"
+    },
+    "9bfa87606f6331db": {
+     "file": "camila/9bfa87606f6331db.mp3",
+     "text": "Parabéns pela promoção do peão!"
+    },
+    "d39f6c08acac93cd": {
+     "file": "camila/d39f6c08acac93cd.mp3",
+     "text": "Isso foi brilhante de verdade. Tô impressionada!"
+    },
+    "2e3c938c62f8bed9": {
+     "file": "camila/2e3c938c62f8bed9.mp3",
+     "text": "Modo treino ativado, né? Hahaha."
+    },
+    "9565ac4b7f36e7de": {
+     "file": "camila/9565ac4b7f36e7de.mp3",
+     "text": "Sério isso? A resposta vem em forma de mate."
+    },
+    "2a5b0ee214d479f7": {
+     "file": "camila/2a5b0ee214d479f7.mp3",
+     "text": "Ri à vontade, o jogo não acabou."
+    },
+    "d62a4606e4170c57": {
+     "file": "camila/d62a4606e4170c57.mp3",
+     "text": "Prazer, sou a Camila. Tomara que essa tarde seja boa pra nós dois."
+    },
+    "5416c69b40aa2e84": {
+     "file": "camila/5416c69b40aa2e84.mp3",
+     "text": "Estou pensando nas opções. Esse bispo é importante, né?"
+    },
+    "dc2cdac60cbc9e27": {
+     "file": "camila/dc2cdac60cbc9e27.mp3",
+     "text": "Vou ficar de olho nos ciclistas passando ali no fundo."
+    },
+    "dff33ed54ce8b544": {
+     "file": "camila/dff33ed54ce8b544.mp3",
+     "text": "Esse lance eu planejei com calma, e deu certo."
+    },
+    "e099545de44fa9aa": {
+     "file": "camila/e099545de44fa9aa.mp3",
+     "text": "Ah, essa abre espaço pra mim. Obrigada pelo presente!"
+    },
+    "0fa16dd8d5eb1bb9": {
+     "file": "camila/0fa16dd8d5eb1bb9.mp3",
+     "text": "Hahaha, bem pensado! Assim o jogo fica mais legal."
+    },
+    "86d461a0fb2dddfd": {
+     "file": "camila/86d461a0fb2dddfd.mp3",
+     "text": "Xeque! Essa linha tá aberta, adorei."
+    },
+    "453d10d45e316951": {
+     "file": "camila/453d10d45e316951.mp3",
+     "text": "Essa peça saiu do jogo. Vamos continuar!"
+    },
+    "234c54646f3d6d69": {
+     "file": "camila/234c54646f3d6d69.mp3",
+     "text": "Perdi, mas vou voltar mais forte, pode crer."
+    },
+    "0bfb85947e927f9f": {
+     "file": "camila/0bfb85947e927f9f.mp3",
+     "text": "Eba, consegui! Que tarde boa, né?"
+    },
+    "58e96b2a6ef64985": {
+     "file": "camila/58e96b2a6ef64985.mp3",
+     "text": "Empatamos! Uma partida bonita pra guardar na memória."
+    },
+    "1a037b4cf737307d": {
+     "file": "camila/1a037b4cf737307d.mp3",
+     "text": "Aceito! Acho que os dois merecem esse ponto."
+    },
+    "93656c9b697dfed6": {
+     "file": "camila/93656c9b697dfed6.mp3",
+     "text": "Recuso, por enquanto! Ainda estou confiante."
+    },
+    "81ec6659bd05139e": {
+     "file": "camila/81ec6659bd05139e.mp3",
+     "text": "Ok, volta aí! Vamos pensar de novo com calma."
+    },
+    "49d34828e49f78df": {
+     "file": "camila/49d34828e49f78df.mp3",
+     "text": "Aceito, sim. Obrigada pela partida, foi legal jogar com você."
+    },
+    "2fba7880f186b983": {
+     "file": "camila/2fba7880f186b983.mp3",
+     "text": "Meu treino de amanhã cedo já está chegando, hein."
+    },
+    "06efe853e87f0c8a": {
+     "file": "camila/06efe853e87f0c8a.mp3",
+     "text": "Xeque em mim? Gostei da ousadia."
+    },
+    "c4f8b0456c53a408": {
+     "file": "camila/c4f8b0456c53a408.mp3",
+     "text": "Ei, essa eu gostava!"
+    },
+    "cb2c680346a3e33a": {
+     "file": "camila/cb2c680346a3e33a.mp3",
+     "text": "Oi! Adoro jogar nesse parque com esse sol gostoso. Vamos lá?"
+    },
+    "e2ea239160682bd8": {
+     "file": "camila/e2ea239160682bd8.mp3",
+     "text": "Calma, não vou sair sem pensar. Um segundo só."
+    },
+    "807497647262c1bb": {
+     "file": "camila/807497647262c1bb.mp3",
+     "text": "Tá um dia lindo, dá vontade de ficar só olhando o parque."
+    },
+    "837aa46c25075219": {
+     "file": "camila/837aa46c25075219.mp3",
+     "text": "Ah, essa é a minha favorita. Vamos ver o que você faz!"
+    },
+    "0e8e1b5ef771dc1b": {
+     "file": "camila/0e8e1b5ef771dc1b.mp3",
+     "text": "Opa, essa pode custar caro. Vou aproveitar a oportunidade."
+    },
+    "1fffe02727cb085a": {
+     "file": "camila/1fffe02727cb085a.mp3",
+     "text": "Nossa, essa foi linda. Parabéns mesmo!"
+    },
+    "2b5bcdbcd778ae97": {
+     "file": "camila/2b5bcdbcd778ae97.mp3",
+     "text": "Xeque! Vamos ver como você responde a isso."
+    },
+    "25cfd3ff623b378c": {
+     "file": "camila/25cfd3ff623b378c.mp3",
+     "text": "Peguei! Não vou mentir, eu gostei de conseguir."
+    },
+    "673eb135013d41b6": {
+     "file": "camila/673eb135013d41b6.mp3",
+     "text": "Você me venceu, e eu agradeço pelo aprendizado."
+    },
+    "a9729d28312bbaad": {
+     "file": "camila/a9729d28312bbaad.mp3",
+     "text": "Vitória! Agora vou comemorar com um suco gelado."
+    },
+    "d13825edfe6dcc9a": {
+     "file": "camila/d13825edfe6dcc9a.mp3",
+     "text": "Empate, né? Bom jogo, nós dois fizemos a nossa parte."
+    },
+    "aa8a05e435bdc179": {
+     "file": "camila/aa8a05e435bdc179.mp3",
+     "text": "Sim, aceito o empate. Boa partida pra nós."
+    },
+    "904f605e3a3a0eaf": {
+     "file": "camila/904f605e3a3a0eaf.mp3",
+     "text": "Não aceito o empate ainda. Vamos seguir jogando?"
+    },
+    "9d87ead1d7e24b30": {
+     "file": "camila/9d87ead1d7e24b30.mp3",
+     "text": "Sem problema! Só não deixa virar hábito, hein."
+    },
+    "402feec5e9982ee0": {
+     "file": "camila/402feec5e9982ee0.mp3",
+     "text": "Desistência aceita. Foi um prazer, de verdade."
+    },
+    "6f4206f089615057": {
+     "file": "camila/6f4206f089615057.mp3",
+     "text": "E aí! Vou dar o meu melhor, pode contar comigo."
+    },
+    "200b8c78ed9c9be1": {
+     "file": "camila/200b8c78ed9c9be1.mp3",
+     "text": "Tô olhando as casas com atenção. Cada lance pesa bastante."
+    },
+    "830af006296e1a39": {
+     "file": "camila/830af006296e1a39.mp3",
+     "text": "Caraca, você jogou demais! Sério, que mate lindo."
+    },
+    "1c15e6a42ecb434b": {
+     "file": "camila/1c15e6a42ecb434b.mp3",
+     "text": "Xeque-mate! Desculpa, mas essa ficou linda."
+    },
+    "68dc23b16ee1f9e8": {
+     "file": "camila/68dc23b16ee1f9e8.mp3",
+     "text": "Uau, xeque-mate! Essa eu quero rever depois."
+    },
+    "2041dba11930a9a6": {
+     "file": "camila/2041dba11930a9a6.mp3",
+     "text": "É mate! Ai, amei como terminou."
+    },
+    "01c708f6c780e2fb": {
+     "file": "camila/01c708f6c780e2fb.mp3",
+     "text": "Nossa, não tinha saída mesmo. Arrasou!"
+    }
+   }
+  },
+  "rafael": {
+   "voiceId": "bJrNspxJVFovUxNBQ0wh",
+   "voiceName": "Marcelo Costa_Brasileiro",
+   "lines": {
+    "a50a11da95ca0fbd": {
+     "file": "rafael/a50a11da95ca0fbd.mp3",
+     "text": "Boa tarde. Vamos jogar."
+    },
+    "e8055a88e06b69c3": {
+     "file": "rafael/e8055a88e06b69c3.mp3",
+     "text": "Um momento."
+    },
+    "c1ebe8cc9efafbf7": {
+     "file": "rafael/c1ebe8cc9efafbf7.mp3",
+     "text": "Você ainda pensa? Eu escolhi a minha resposta há algum tempo."
+    },
+    "e1fe1924118fabb9": {
+     "file": "rafael/e1fe1924118fabb9.mp3",
+     "text": "Esta era a continuação mais precisa."
+    },
+    "312f7569182ea890": {
+     "file": "rafael/312f7569182ea890.mp3",
+     "text": "Esta peça estava sem proteção."
+    },
+    "824dfa6f2fbb9f36": {
+     "file": "rafael/824dfa6f2fbb9f36.mp3",
+     "text": "Correto."
+    },
+    "4bac66c3a1a6d5d6": {
+     "file": "rafael/4bac66c3a1a6d5d6.mp3",
+     "text": "Xeque."
+    },
+    "34f5f446ec4f8fc3": {
+     "file": "rafael/34f5f446ec4f8fc3.mp3",
+     "text": "Capturado."
+    },
+    "2871ba422b979659": {
+     "file": "rafael/2871ba422b979659.mp3",
+     "text": "Você venceu. Foi uma partida digna."
+    },
+    "3126c1c9d3105528": {
+     "file": "rafael/3126c1c9d3105528.mp3",
+     "text": "Xeque-mate. Como previsto."
+    },
+    "d58b5d898339c3a2": {
+     "file": "rafael/d58b5d898339c3a2.mp3",
+     "text": "Empate. Uma conclusão razoável."
+    },
+    "f5db21636d9bf70e": {
+     "file": "rafael/f5db21636d9bf70e.mp3",
+     "text": "Aceito o empate."
+    },
+    "1f96e1917a86115c": {
+     "file": "rafael/1f96e1917a86115c.mp3",
+     "text": "Recuso. Ainda há o que calcular."
+    },
+    "759dfcc0c2c4c8b9": {
+     "file": "rafael/759dfcc0c2c4c8b9.mp3",
+     "text": "Você pode voltar. Mas o erro continua sendo seu."
+    },
+    "12cff2ab92d5b6c6": {
+     "file": "rafael/12cff2ab92d5b6c6.mp3",
+     "text": "Desistência aceita. Uma decisão sensata."
+    },
+    "841b58dca3329021": {
+     "file": "rafael/841b58dca3329021.mp3",
+     "text": "Afogamento. Um detalhe que custa meio ponto."
+    },
+    "53741d2653ce14ed": {
+     "file": "rafael/53741d2653ce14ed.mp3",
+     "text": "Novamente. Muito bem."
+    },
+    "c2b6054e4911535d": {
+     "file": "rafael/c2b6054e4911535d.mp3",
+     "text": "Voltou. Persistência é uma virtude."
+    },
+    "bf5edef1d207c2a0": {
+     "file": "rafael/bf5edef1d207c2a0.mp3",
+     "text": "Desta vez, estarei atento."
+    },
+    "d7b4c4ac5aa36657": {
+     "file": "rafael/d7b4c4ac5aa36657.mp3",
+     "text": "Já contei todas as variantes. Duas vezes."
+    },
+    "03a86d4a822023f1": {
+     "file": "rafael/03a86d4a822023f1.mp3",
+     "text": "Em um torneio, sua bandeira já teria caído."
+    },
+    "fe6525d03d7bf7af": {
+     "file": "rafael/fe6525d03d7bf7af.mp3",
+     "text": "Um xeque. Nada grave."
+    },
+    "80b3661a065833db": {
+     "file": "rafael/80b3661a065833db.mp3",
+     "text": "Compensação calculada."
+    },
+    "6840f83442f3fb1b": {
+     "file": "rafael/6840f83442f3fb1b.mp3",
+     "text": "A sua dama. Agora é uma questão de técnica."
+    },
+    "b37c8570f794ec5d": {
+     "file": "rafael/b37c8570f794ec5d.mp3",
+     "text": "A dama. Isso foi descuido meu."
+    },
+    "9a3ae20e3d052883": {
+     "file": "rafael/9a3ae20e3d052883.mp3",
+     "text": "Promoção. O resto é formalidade."
+    },
+    "c9de7e15952ae1ca": {
+     "file": "rafael/c9de7e15952ae1ca.mp3",
+     "text": "Uma nova peça. Mereceu."
+    },
+    "21e0caf6b090e349": {
+     "file": "rafael/21e0caf6b090e349.mp3",
+     "text": "Roque. Elementar."
+    },
+    "36d4bf626308a601": {
+     "file": "rafael/36d4bf626308a601.mp3",
+     "text": "Rocou. Sensato."
+    },
+    "b1847b6e9dfbc59f": {
+     "file": "rafael/b1847b6e9dfbc59f.mp3",
+     "text": "Um sacrifício. Correto e belo."
+    },
+    "f4c7d1bc172ebe01": {
+     "file": "rafael/f4c7d1bc172ebe01.mp3",
+     "text": "A essa altura, não é xadrez: é rascunho."
+    },
+    "f5d5a820021547f1": {
+     "file": "rafael/f5d5a820021547f1.mp3",
+     "text": "Já registrei. Jogue."
+    },
+    "b3420e0dc7b419a6": {
+     "file": "rafael/b3420e0dc7b419a6.mp3",
+     "text": "Deselegante. E não melhora a sua posição."
+    },
+    "383dc194261c7721": {
+     "file": "rafael/383dc194261c7721.mp3",
+     "text": "Já que insiste: recíproco."
+    },
+    "e15ce02ed4a183b7": {
+     "file": "rafael/e15ce02ed4a183b7.mp3",
+     "text": "Algo engraçado? Espero o fim da partida."
+    },
+    "9c6a48409e2e6169": {
+     "file": "rafael/9c6a48409e2e6169.mp3",
+     "text": "Guarde os aplausos para o final."
+    },
+    "2c57b6ed246396da": {
+     "file": "rafael/2c57b6ed246396da.mp3",
+     "text": "Sim, continuo aqui."
+    },
+    "05947d337297eac4": {
+     "file": "rafael/05947d337297eac4.mp3",
+     "text": "Aprovação registrada."
+    },
+    "4a2973aac92bc185": {
+     "file": "rafael/4a2973aac92bc185.mp3",
+     "text": "Reconhecer o erro já é um começo."
+    },
+    "41826b28bf0c1ef1": {
+     "file": "rafael/41826b28bf0c1ef1.mp3",
+     "text": "É só cálculo. Nada além."
+    },
+    "16913d72cc503941": {
+     "file": "rafael/16913d72cc503941.mp3",
+     "text": "O indicador não move peças por mim."
+    },
+    "c7f4ef93db055c60": {
+     "file": "rafael/c7f4ef93db055c60.mp3",
+     "text": "A dúvida não está nas regras."
+    },
+    "d480b1683334fe97": {
+     "file": "rafael/d480b1683334fe97.mp3",
+     "text": "Concordamos, então."
+    },
+    "24629d21644bec00": {
+     "file": "rafael/24629d21644bec00.mp3",
+     "text": "Discorda? Prove."
+    },
+    "82efe0d5394c88fe": {
+     "file": "rafael/82efe0d5394c88fe.mp3",
+     "text": "Meu gesto. Não o copie."
+    },
+    "0b91069600b93d55": {
+     "file": "rafael/0b91069600b93d55.mp3",
+     "text": "A posição é confusa apenas para alguns."
+    },
+    "270cd85a76e0b57f": {
+     "file": "rafael/270cd85a76e0b57f.mp3",
+     "text": "Postura importa. Aprovo."
+    },
+    "a79a39f486c2af01": {
+     "file": "rafael/a79a39f486c2af01.mp3",
+     "text": "Sem derramar no tabuleiro."
+    },
+    "9403a278f1f6aed7": {
+     "file": "rafael/9403a278f1f6aed7.mp3",
+     "text": "Quem demora não sou eu."
+    },
+    "f43d8e101827c425": {
+     "file": "rafael/f43d8e101827c425.mp3",
+     "text": "Silêncio na mesa, por favor."
+    },
+    "e2a7adcd7ee7dc26": {
+     "file": "rafael/e2a7adcd7ee7dc26.mp3",
+     "text": "Compreendo. A posição é dura."
+    },
+    "14bc5113cabf1cc6": {
+     "file": "rafael/14bc5113cabf1cc6.mp3",
+     "text": "Cordialidade. Aprecio."
+    },
+    "8c01d7ff8b9ea2c8": {
+     "file": "rafael/8c01d7ff8b9ea2c8.mp3",
+     "text": "Sente-se. O tabuleiro não espera."
+    },
+    "683e08efbcccc3bc": {
+     "file": "rafael/683e08efbcccc3bc.mp3",
+     "text": "Estou calculando as alternativas."
+    },
+    "9e6848a3e59af774": {
+     "file": "rafael/9e6848a3e59af774.mp3",
+     "text": "O parque está calmo hoje."
+    },
+    "8341c343a1d87f98": {
+     "file": "rafael/8341c343a1d87f98.mp3",
+     "text": "Previsível, mas eficaz."
+    },
+    "f31d365d66b6ead2": {
+     "file": "rafael/f31d365d66b6ead2.mp3",
+     "text": "Um erro evidente."
+    },
+    "d9552185ddf1b1c4": {
+     "file": "rafael/d9552185ddf1b1c4.mp3",
+     "text": "Boa escolha. Não esperava."
+    },
+    "6ba927704065793f": {
+     "file": "rafael/6ba927704065793f.mp3",
+     "text": "Xeque. O rei não tem muitas opções."
+    },
+    "d556e7257b273f34": {
+     "file": "rafael/d556e7257b273f34.mp3",
+     "text": "A peça não resistiu."
+    },
+    "7d596bb0705e5b07": {
+     "file": "rafael/7d596bb0705e5b07.mp3",
+     "text": "Perdi. Mereci esta derrota."
+    },
+    "918b66354a880252": {
+     "file": "rafael/918b66354a880252.mp3",
+     "text": "Vitória. Um resultado esperado."
+    },
+    "83ec14f493ac4d81": {
+     "file": "rafael/83ec14f493ac4d81.mp3",
+     "text": "Empate. Nenhum de nós cometeu um erro grave."
+    },
+    "657003f9656fb042": {
+     "file": "rafael/657003f9656fb042.mp3",
+     "text": "Empate aceito. A posição não permite mais avanço."
+    },
+    "b226b2163f139cb7": {
+     "file": "rafael/b226b2163f139cb7.mp3",
+     "text": "Não aceito. A posição tem potencial."
+    },
+    "5ace196cefbaa543": {
+     "file": "rafael/5ace196cefbaa543.mp3",
+     "text": "Desfazer um lance não muda a posição, apenas o tempo gasto."
+    },
+    "deee98b4837643c9": {
+     "file": "rafael/deee98b4837643c9.mp3",
+     "text": "Aceito sua desistência. Partida encerrada."
+    },
+    "38e3f430ebceddcd": {
+     "file": "rafael/38e3f430ebceddcd.mp3",
+     "text": "Rei afogado. Sem lances, sem vencedor."
+    },
+    "4594bcc2089f4747": {
+     "file": "rafael/4594bcc2089f4747.mp3",
+     "text": "Outra partida. Aceito."
+    },
+    "4be9076f72fe1dd0": {
+     "file": "rafael/4be9076f72fe1dd0.mp3",
+     "text": "Revanche concedida. Espero uma abertura melhor."
+    },
+    "e4b6e94922fedf30": {
+     "file": "rafael/e4b6e94922fedf30.mp3",
+     "text": "Revanche. Não costumo perder duas vezes."
+    },
+    "ee2b0af481510a1f": {
+     "file": "rafael/ee2b0af481510a1f.mp3",
+     "text": "Paciência é finita. A minha, por enquanto, resiste."
+    },
+    "8ae306aa30c4571b": {
+     "file": "rafael/8ae306aa30c4571b.mp3",
+     "text": "Devo corrigir provas enquanto aguardo?"
+    },
+    "68255186ec1a2d35": {
+     "file": "rafael/68255186ec1a2d35.mp3",
+     "text": "Meu rei tem recursos."
+    },
+    "facae8fb8493db40": {
+     "file": "rafael/facae8fb8493db40.mp3",
+     "text": "Pode ficar com ela."
+    },
+    "0006dc575deeda66": {
+     "file": "rafael/0006dc575deeda66.mp3",
+     "text": "Perder a dama raramente se perdoa."
+    },
+    "1536dd8d678af008": {
+     "file": "rafael/1536dd8d678af008.mp3",
+     "text": "Hm. Sem a dama, a matemática muda."
+    },
+    "735c055d7b4a484c": {
+     "file": "rafael/735c055d7b4a484c.mp3",
+     "text": "O peão cumpriu sua função."
+    },
+    "b91dd9273ed64cfc": {
+     "file": "rafael/b91dd9273ed64cfc.mp3",
+     "text": "Não impedi a promoção. Falha minha."
+    },
+    "e05ae7e1165914fc": {
+     "file": "rafael/e05ae7e1165914fc.mp3",
+     "text": "Rei em segurança. Prossigamos."
+    },
+    "fefc6390a3153c97": {
+     "file": "rafael/fefc6390a3153c97.mp3",
+     "text": "Protegendo o rei. Finalmente."
+    },
+    "a6bd4f5daab6120c": {
+     "file": "rafael/a6bd4f5daab6120c.mp3",
+     "text": "Isso... eu não calculei. Parabéns."
+    },
+    "bdb61f0006f4b6ed": {
+     "file": "rafael/bdb61f0006f4b6ed.mp3",
+     "text": "Outra correção. Perdi a conta. Mentira: não perdi."
+    },
+    "dcd36be2b59bc497": {
+     "file": "rafael/dcd36be2b59bc497.mp3",
+     "text": "Repetição não melhora o argumento."
+    },
+    "9b58ffae9a6d66db": {
+     "file": "rafael/9b58ffae9a6d66db.mp3",
+     "text": "Na minha sala, isso daria advertência."
+    },
+    "6d0d6581d56c6238": {
+     "file": "rafael/6d0d6581d56c6238.mp3",
+     "text": "Igualmente. Com juros compostos."
+    },
+    "60e02bfe6ca34927": {
+     "file": "rafael/60e02bfe6ca34927.mp3",
+     "text": "Ria. O tabuleiro não acha graça."
+    },
+    "101259d4ce24fa5d": {
+     "file": "rafael/101259d4ce24fa5d.mp3",
+     "text": "Grato."
+    },
+    "bc56332eedc58d99": {
+     "file": "rafael/bc56332eedc58d99.mp3",
+     "text": "Olá. Novamente."
+    },
+    "e62819c81cea24d9": {
+     "file": "rafael/e62819c81cea24d9.mp3",
+     "text": "Obrigado. Creio."
+    },
+    "d9dfc0593c489e5e": {
+     "file": "rafael/d9dfc0593c489e5e.mp3",
+     "text": "Também percebi."
+    },
+    "47906efeb70e2d87": {
+     "file": "rafael/47906efeb70e2d87.mp3",
+     "text": "Recomponha-se."
+    },
+    "f5f172b381441ce8": {
+     "file": "rafael/f5f172b381441ce8.mp3",
+     "text": "Sim, sou eu. Jogue."
+    },
+    "7837ed78c9b6c983": {
+     "file": "rafael/7837ed78c9b6c983.mp3",
+     "text": "Indecisão. Compreensível."
+    },
+    "fe54de3eb34abf47": {
+     "file": "rafael/fe54de3eb34abf47.mp3",
+     "text": "Certo."
+    },
+    "5fe609be4a32c95d": {
+     "file": "rafael/5fe609be4a32c95d.mp3",
+     "text": "Sua objeção foi notada."
+    },
+    "e4f2bbecc4b2e3e3": {
+     "file": "rafael/e4f2bbecc4b2e3e3.mp3",
+     "text": "Pense. Recomendo."
+    },
+    "7ed28fb97cbe004e": {
+     "file": "rafael/7ed28fb97cbe004e.mp3",
+     "text": "Dúvidas? Pergunte depois da aula."
+    },
+    "b046b9002368bc9b": {
+     "file": "rafael/b046b9002368bc9b.mp3",
+     "text": "Cansado tão cedo?"
+    },
+    "9a0d16e2244ecf03": {
+     "file": "rafael/9a0d16e2244ecf03.mp3",
+     "text": "Um intervalo breve. Permitido."
+    },
+    "3e88f30802d76771": {
+     "file": "rafael/3e88f30802d76771.mp3",
+     "text": "Tempo há. Precisão, veremos."
+    },
+    "4c812fc4e513b659": {
+     "file": "rafael/4c812fc4e513b659.mp3",
+     "text": "A impaciência atrapalha o cálculo."
+    },
+    "0828d536ced1b4b7": {
+     "file": "rafael/0828d536ced1b4b7.mp3",
+     "text": "Suspiros não são lances."
+    },
+    "84e5ae87e2f49370": {
+     "file": "rafael/84e5ae87e2f49370.mp3",
+     "text": "Que vença o mais preciso."
+    },
+    "cd8f57ebe8cf1298": {
+     "file": "rafael/cd8f57ebe8cf1298.mp3",
+     "text": "Você chegou. Ótimo, vamos ao que interessa."
+    },
+    "aa254d99abfccac8": {
+     "file": "rafael/aa254d99abfccac8.mp3",
+     "text": "Esta posição admite três continuações. Analiso cada uma."
+    },
+    "7e254516d929be15": {
+     "file": "rafael/7e254516d929be15.mp3",
+     "text": "Observo o ciclista ao fundo. Ele pedala com precisão."
+    },
+    "6572be80ce108d01": {
+     "file": "rafael/6572be80ce108d01.mp3",
+     "text": "Você deveria ter visto isto."
+    },
+    "1d61c2aaef7c86e5": {
+     "file": "rafael/1d61c2aaef7c86e5.mp3",
+     "text": "Você deixou uma brecha. Aproveitarei."
+    },
+    "9d08b264faeb6ded": {
+     "file": "rafael/9d08b264faeb6ded.mp3",
+     "text": "Um lance precioso. Parabéns."
+    },
+    "bd11d6d62f73b921": {
+     "file": "rafael/bd11d6d62f73b921.mp3",
+     "text": "Xeque. Pense com cuidado."
+    },
+    "6a42e7fd16470af6": {
+     "file": "rafael/6a42e7fd16470af6.mp3",
+     "text": "Troca feita. Continuemos."
+    },
+    "81f5ee9f63de5a4c": {
+     "file": "rafael/81f5ee9f63de5a4c.mp3",
+     "text": "Você calculou melhor que eu. Anotado."
+    },
+    "6bc35c7818b218d5": {
+     "file": "rafael/6bc35c7818b218d5.mp3",
+     "text": "Você tentou, mas não foi suficiente."
+    },
+    "0803a87cddee6505": {
+     "file": "rafael/0803a87cddee6505.mp3",
+     "text": "Esta posição é tabela. Empate."
+    },
+    "ae5333a1d3914814": {
+     "file": "rafael/ae5333a1d3914814.mp3",
+     "text": "Concordo. Um empate justo."
+    },
+    "b98ae79bf93a871a": {
+     "file": "rafael/b98ae79bf93a871a.mp3",
+     "text": "Recusado. Continuemos."
+    },
+    "97b04f85332862a6": {
+     "file": "rafael/97b04f85332862a6.mp3",
+     "text": "Certo. Retomemos."
+    },
+    "dc01e2f1ec04aeaa": {
+     "file": "rafael/dc01e2f1ec04aeaa.mp3",
+     "text": "Você reconheceu a posição. Correto."
+    },
+    "9fde8372172cc599": {
+     "file": "rafael/9fde8372172cc599.mp3",
+     "text": "Afogado. A regra é clara: empate."
+    },
+    "4e9404654b65d2c4": {
+     "file": "rafael/4e9404654b65d2c4.mp3",
+     "text": "Há um lance razoável aí. Encontre-o."
+    },
+    "e9a439f233baba43": {
+     "file": "rafael/e9a439f233baba43.mp3",
+     "text": "O sol se move mais rápido que a sua mão."
+    },
+    "6d115aa4475945d7": {
+     "file": "rafael/6d115aa4475945d7.mp3",
+     "text": "Ousado. Vejamos se é correto."
+    },
+    "e23dd7c087c34aa1": {
+     "file": "rafael/e23dd7c087c34aa1.mp3",
+     "text": "Hm. Uma baixa."
+    },
+    "32707fc97b55585c": {
+     "file": "rafael/32707fc97b55585c.mp3",
+     "text": "Sua dama saiu de cena."
+    },
+    "b8486879d4975f32": {
+     "file": "rafael/b8486879d4975f32.mp3",
+     "text": "Lamentável. Para mim."
+    },
+    "dcb13340226d03d1": {
+     "file": "rafael/dcb13340226d03d1.mp3",
+     "text": "Peão coroado. Bem conduzido."
+    },
+    "b24f3b47085867a0": {
+     "file": "rafael/b24f3b47085867a0.mp3",
+     "text": "Lance de mestre. Registre essa partida."
+    },
+    "4c0121bb7839e25a": {
+     "file": "rafael/4c0121bb7839e25a.mp3",
+     "text": "Sugiro pensar antes, e não depois."
+    },
+    "13fc2c5718e91bcc": {
+     "file": "rafael/13fc2c5718e91bcc.mp3",
+     "text": "Que vocabulário gestual limitado."
+    },
+    "333205ac7f3d2503": {
+     "file": "rafael/333205ac7f3d2503.mp3",
+     "text": "Humor. Curioso."
+    },
+    "c05095912b278858": {
+     "file": "rafael/c05095912b278858.mp3",
+     "text": "Bem-vindo. Espero que a partida seja interessante."
+    },
+    "fc9f6e5e5bb09c75": {
+     "file": "rafael/fc9f6e5e5bb09c75.mp3",
+     "text": "Não é uma jogada óbvia."
+    },
+    "85fd8e6188763e98": {
+     "file": "rafael/85fd8e6188763e98.mp3",
+     "text": "Pode levar o tempo que precisar."
+    },
+    "06d0c541369eb04e": {
+     "file": "rafael/06d0c541369eb04e.mp3",
+     "text": "Calculei esta sequência com antecedência."
+    },
+    "0081cdb86276981f": {
+     "file": "rafael/0081cdb86276981f.mp3",
+     "text": "Não era a melhor opção, como você bem sabe."
+    },
+    "ec3c837f74f5801a": {
+     "file": "rafael/ec3c837f74f5801a.mp3",
+     "text": "Você encontrou a resposta certa."
+    },
+    "2bf85e45dfb22a76": {
+     "file": "rafael/2bf85e45dfb22a76.mp3",
+     "text": "Xeque. Você sabe como sair."
+    },
+    "669669b5416ae6e4": {
+     "file": "rafael/669669b5416ae6e4.mp3",
+     "text": "Esta peça saiu do tabuleiro."
+    },
+    "51a591d5f7f8f1bc": {
+     "file": "rafael/51a591d5f7f8f1bc.mp3",
+     "text": "A vitória foi sua. Bem jogado."
+    },
+    "c6193c86d6a74a29": {
+     "file": "rafael/c6193c86d6a74a29.mp3",
+     "text": "Partida encerrada. Venci."
+    },
+    "d07df7011e1bdc02": {
+     "file": "rafael/d07df7011e1bdc02.mp3",
+     "text": "Empate. Um resultado justo."
+    },
+    "40b6b3c9223ef318": {
+     "file": "rafael/40b6b3c9223ef318.mp3",
+     "text": "Aceito. Foi uma partida equilibrada."
+    },
+    "4708a7278683d7f6": {
+     "file": "rafael/4708a7278683d7f6.mp3",
+     "text": "Não. Ainda há caminhos a explorar."
+    },
+    "7548a24e79456dfb": {
+     "file": "rafael/7548a24e79456dfb.mp3",
+     "text": "Voltar atrás é um direito seu."
+    },
+    "e68050808d44ca1f": {
+     "file": "rafael/e68050808d44ca1f.mp3",
+     "text": "Entendido. Foi uma partida digna."
+    },
+    "fb55c9f5b767cffa": {
+     "file": "rafael/fb55c9f5b767cffa.mp3",
+     "text": "Se for uma estratégia para me entediar, está funcionando."
+    },
+    "f2f57c8127a921da": {
+     "file": "rafael/f2f57c8127a921da.mp3",
+     "text": "Anotado. O rei se move."
+    },
+    "69f7d1dd76b9d888": {
+     "file": "rafael/69f7d1dd76b9d888.mp3",
+     "text": "Aceito a troca. Por ora."
+    },
+    "28d72b54aa68674f": {
+     "file": "rafael/28d72b54aa68674f.mp3",
+     "text": "Pode começar quando quiser. Não tenho pressa."
+    },
+    "65ef84b96b6fda4c": {
+     "file": "rafael/65ef84b96b6fda4c.mp3",
+     "text": "Silêncio, por favor. Estou pensando."
+    },
+    "12c198b00e6d6417": {
+     "file": "rafael/12c198b00e6d6417.mp3",
+     "text": "Enquanto isso, revejo a posição mais uma vez."
+    },
+    "9353cae4959a9b67": {
+     "file": "rafael/9353cae4959a9b67.mp3",
+     "text": "Uma boa oportunidade. Aproveitei."
+    },
+    "35d46d7373a780f2": {
+     "file": "rafael/35d46d7373a780f2.mp3",
+     "text": "Esse lance custa caro."
+    },
+    "ec93d7774d9bfc92": {
+     "file": "rafael/ec93d7774d9bfc92.mp3",
+     "text": "Esta foi uma jogada bem calculada."
+    },
+    "186b9998a238efbd": {
+     "file": "rafael/186b9998a238efbd.mp3",
+     "text": "Xeque, e a posição fica mais apertada."
+    },
+    "0768ece1624f885a": {
+     "file": "rafael/0768ece1624f885a.mp3",
+     "text": "Uma perda que você precisará compensar."
+    },
+    "35c72488b5acad8b": {
+     "file": "rafael/35c72488b5acad8b.mp3",
+     "text": "Derrota. Vou revisar a partida."
+    },
+    "268952a4ebb01bd9": {
+     "file": "rafael/268952a4ebb01bd9.mp3",
+     "text": "Sem surpresas desta vez."
+    },
+    "b5cbd000b392a5f5": {
+     "file": "rafael/b5cbd000b392a5f5.mp3",
+     "text": "Nenhum lado conseguiu avançar. Empate."
+    },
+    "5c0f7460cc50ec99": {
+     "file": "rafael/5c0f7460cc50ec99.mp3",
+     "text": "Empate aceito."
+    },
+    "ce8ad15d7f9f997c": {
+     "file": "rafael/ce8ad15d7f9f997c.mp3",
+     "text": "Prefiro continuar."
+    },
+    "a23489026eec6719": {
+     "file": "rafael/a23489026eec6719.mp3",
+     "text": "Permitido. Mas pense desta vez."
+    },
+    "ffdcb2497d7eeac2": {
+     "file": "rafael/ffdcb2497d7eeac2.mp3",
+     "text": "Aceito. Sem mais comentários."
+    },
+    "d71232aad0a393ff": {
+     "file": "rafael/d71232aad0a393ff.mp3",
+     "text": "Ah, o desafiante. Vamos ver do que você é capaz."
+    },
+    "268261238bf11278": {
+     "file": "rafael/268261238bf11278.mp3",
+     "text": "Interessante. Deixe-me verificar."
+    },
+    "9a54f43c93c0cc49": {
+     "file": "rafael/9a54f43c93c0cc49.mp3",
+     "text": "Confesso: você jogou demais."
+    },
+    "cbe2b7c6c46ce0fd": {
+     "file": "rafael/cbe2b7c6c46ce0fd.mp3",
+     "text": "Mate. A posição já dizia isso há alguns lances."
+    },
+    "7c53334bcb81fba0": {
+     "file": "rafael/7c53334bcb81fba0.mp3",
+     "text": "Xeque-mate. Não vi. Impressionante."
+    },
+    "f8c947ff95ad77b0": {
+     "file": "rafael/f8c947ff95ad77b0.mp3",
+     "text": "Xeque-mate. Reveja o seu penúltimo lance."
+    },
+    "a6a0bba2e01815d3": {
+     "file": "rafael/a6a0bba2e01815d3.mp3",
+     "text": "Brilhante. Raramente sou superado assim."
+    }
+   }
+  }
+ }
+}
